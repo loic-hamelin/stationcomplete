@@ -1,8 +1,8 @@
 {
-  "v": "2026-11-05",
-  "stations": 3286,
-  "platforms": 13071,
-  "withoutPlatform": 279,
+  "v": "2026-11-30",
+  "stations": 3285,
+  "platforms": 21055,
+  "withoutPlatform": 239,
   "withoutPlatformSample": [
     "Planès",
     "Frontignan",
@@ -12,7 +12,6 @@
     "Caillet",
     "Le Boulou-Le Perthus",
     "Saint-Lieux-lès-Lavaur",
-    "Montenvers - Mer de Glace",
     "Les Tuffes",
     "Gare de Boissy-la-Rivière",
     "Grand Soldat",
@@ -22,17 +21,15 @@
     "Gare de Froissy Musée",
     "Cransac",
     "Ambert",
-    "Belleville-sur-Vie",
-    "Trôo"
+    "Trôo",
+    "Arrivée du vélorail (gare d'Etampes)",
+    "Départ du vélorail de la Juine"
   ],
-  "legacySignStations": 69,
+  "legacySignStations": 61,
   "legacySignSample": [
-    "Fontenay-le-Fleury",
     "Villepreux - Les Clayes",
     "Plaisir - Grignon",
     "Maintenon",
-    "Saint-Étienne-du-Rouvray",
-    "Trappes",
     "Bessay-sur-Allier",
     "Val de Reuil",
     "Colmar",
@@ -43,13 +40,23 @@
     "Mantes-la-Jolie",
     "La Villette - Saint-Prest",
     "Le Perray",
-    "Versailles Château Rive Gauche",
     "Vitry-le-François",
     "Châlons-en-Champagne",
-    "Callac"
+    "Lauterbourg",
+    "Strasbourg",
+    "Pont-de-l'Arche",
+    "Crépy-en-Valois",
+    "Rothau"
   ],
   "empriseKm2": {
     "median": 0.064,
-    "max": 0.634
-  }
+    "max": 0.693
+  },
+  "gauges": {
+    "stations": 3285,
+    "withPlatforms": 3038,
+    "incomplete": 2985
+  },
+  "outsideBounds": 0,
+  "outsideBoundsSample": []
 }
